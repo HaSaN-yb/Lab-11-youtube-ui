@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <!-- Left: menu button + logo -->
+    <div class="header-left">
+      <img class="icon-btn" src="images/menu.svg" alt="Menu">
+      <a href="#"><img class="logo" src="images/yt-logo.png" alt="YouTube logo"></a>
+    </div>
+
+    <!-- Center: search bar + mic -->
+    <div class="header-center">
+      <form class="search">
+        <input type="text" placeholder="Search">
+        <button type="submit"><img src="images/search.svg" alt="Search"></button>
+      </form>
+      <button class="mic"><img src="images/mic.svg" alt="Voice search"></button>
+    </div>
+
+    <!-- Right: create, notifications, profile -->
+    <div class="header-right">
+      <button class="create"><img src="images/plus.svg" alt=""> <span>Create</span></button>
+      <img class="icon-btn" src="images/bell.svg" alt="Notifications">
+      <img class="profile" src="images/profile.svg" alt="Profile">
+    </div>
+  </header>
+
+  <!-- ========== SIDEBAR ========== -->
+  <nav class="sidebar">
+    <a href="#" class="active"><img src="images/home.svg" alt=""> Home</a>
+    <a href="#"><img src="images/shorts.svg" alt=""> Shorts</a>
+    <a href="#"><img src="images/subs.svg" alt=""> Subscriptions</a>
+    <a href="#"><img src="images/library.svg" alt=""> Library</a>
+
+    <hr>
+    <p class="side-title">Library</p>
+    <a href="#"><img src="images/history.svg" alt=""> History</a>
+    <a href="#"><img src="images/playlist.svg" alt=""> Playlists</a>
+    <a href="#"><img src="images/later.svg" alt=""> Watch later</a>
+
+    <hr>
+    <p class="side-title">Subscriptions</p>
+    <a href="#" class="sub"><img src="images/sub1.svg" alt=""> Alan Walker</a>
+    <a href="#" class="sub"><img src="images/sub2.svg" alt=""> Alex Costa</a>
+    <a href="#" class="sub"><img src="images/sub3.svg" alt=""> GFXMentor</a>
+    <a href="#" class="sub"><img src="images/sub4.svg" alt=""> Jeremy Lynch</a>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="content">
+
+    <!-- Filter chips -->
+    <div class="chips">
+      <button class="chip active">All</button>
+      <button class="chip">Gaming</button>
+      <button class="chip">Music</button>
+      <button class="chip">Web Development</button>
+      <button class="chip">Computer Science</button>
+      <button class="chip">Podcasts</button>
+      <button class="chip">Live</button>
+      <button class="chip">Data Structures</button>
+    </div>
+
+    <!-- Video grid (6 cards) -->
+    <section class="video-grid">
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb1.jpg" alt="Thumbnail 1">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch1.svg" alt="Dreamina AI">
+          <div class="video-info">
+            <h3>$5 First Purchase: 7 Days of Unlimited Images with Nano Banana 3 &amp; GPT Image 2.6</h3>
+            <p class="channel">Dreamina AI</p>
+            <p class="meta">Sponsored</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb2.jpg" alt="Thumbnail 2">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch2.svg" alt="Apna College">
+          <div class="video-info">
+            <h3>Complete Git and GitHub Tutorial for Beginners</h3>
+            <p class="channel">Apna College</p>
+            <p class="meta">9.2M views • 3y ago</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb3.jpg" alt="Thumbnail 3">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch3.svg" alt="Anoool">
+          <div class="video-info">
+            <h3>How Much YouTube Playables Pays Game Devs (My Real Numbers)</h3>
+            <p class="channel">Anoool</p>
+            <p class="meta">51K views • 3w ago</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb4.jpg" alt="Thumbnail 4">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch4.svg" alt="Deenmedicine">
+          <div class="video-info">
+            <h3>Did This Man Really Find Gog and Magog's Wall?</h3>
+            <p class="channel">Deenmedicine</p>
+            <p class="meta">65K views • 1d ago</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb5.jpg" alt="Thumbnail 5">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch5.svg" alt="Koopekool">
+          <div class="video-info">
+            <h3>He Was #1 Leaderboard... until i joined 😈</h3>
+            <p class="channel">Koopekool</p>
+            <p class="meta">1.7M views • 7d ago</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-card">
+        <div class="thumb">
+          <img src="images/thumb6.jpg" alt="Thumbnail 6">
+        </div>
+        <div class="video-details">
+          <img class="channel-icon" src="images/ch6.svg" alt="A.Rehman">
+          <div class="video-info">
+            <h3>Dark Side of Getting Rich as a Pakistani Freelancer</h3>
+            <p class="channel">A.Rehman</p>
+            <p class="meta">1.5K views • 1d ago</p>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+</body>
+</html>
